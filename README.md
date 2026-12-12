@@ -1,33 +1,9 @@
-Project_Template_ComputerScience2
-📊 Data Insights Dashboard Project
-This repository serves as a STARTER TEMPLATE for the Yearlong Programming Project.
+#DAILY MOOD TRACKER
 
-📂 Repository Structure
-/data → Contains sample JSON datasets you can choose from. You can also refer to Annex A for other examples.
-/docs → Place your project proposal and related documentation here.
-README.md → Basic introduction to your project.
-Instructions:
-Choose a dataset from the /data folder (e.g., students.json, sales.json, movies.json, etc.).
+##RosalFTW - Dhron Abellana, Francis Cabalda, Gaibriel Caseres, Zarea Ko, Nel Rellanos, Sonia Richter
 
-Write your Project Proposal using the provided template in the khub.
+We are trying to solve the current issue of how people's moods are affected in their day to day lives, whether or not they understand it. It's a big issue in the world today due to the fact that people are often oblivious to what they're feeling, and as a result, fail to communicate their emotions properly.
 
-Update this README.md to describe your project idea. Template:
+Our Daily Mood Tracker includes an integer rating from 1 - 5 and extra notes so the user can describe their day and reflect on their mood.
 
-Main header: Project Title
-
-Subheading: Team name and composition
-
-Questions to answer in the README (short, tentative answers okay):
-
-a. What problem are you trying to solve? Think about who has the problem, why it matters, and what people do about it today.
-
-b. What are your app's features? How does the app help solve the problem?
-
-c. What specific data will you handle?
-
-Commit and push your changes to GitHub.
-
-Getting Started
-Fork or clone this repository.
-Open the datasets in the /data folder to explore the contents.
-Follow the proposal template to draft your plan.
+We will handle the integer ratings given in our code.
